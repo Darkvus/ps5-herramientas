@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PS5 — Enlaces</title>
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; padding: 2rem 1.25rem 4rem;
+    background: #0b0e14; color: #e6e9ef;
+    font-family: -apple-system, system-ui, "Segoe UI", Roboto, sans-serif;
+    line-height: 1.5;
+  }
+  main { max-width: 860px; margin: 0 auto; }
+  h1 { font-size: 1.6rem; margin-bottom: .25rem; }
+  .sub { color: #a6adc0; margin-top: 0; margin-bottom: 2rem; font-size: .95rem; }
+  h2 { font-size: 1.1rem; margin-top: 2.5rem; margin-bottom: .75rem; color: #9fb3ff; }
+  .dns-box {
+    background: #14233a; border: 1px solid #2a4a7a; border-radius: 12px;
+    padding: 1.1rem 1.25rem; margin-bottom: .75rem;
+  }
+  .dns-box code {
+    background: #0b0e14; padding: .15rem .5rem; border-radius: 6px;
+    font-size: 1.05rem; color: #ffd27a; user-select: all;
+  }
+  .warn {
+    border-left: 3px solid #e0624a; background: #2a1414; border-radius: 0 8px 8px 0;
+    padding: .6rem .9rem; font-size: .85rem; color: #ffb3a3; margin-top: .6rem;
+  }
+  .cards { display: grid; gap: .75rem; }
+  a.card {
+    display: block; background: #121722; border: 1px solid #232a3a; border-radius: 12px;
+    padding: .9rem 1.1rem; text-decoration: none; color: inherit;
+    transition: border-color .15s;
+  }
+  a.card:hover { border-color: #4a6fe0; }
+  .card-top { display: flex; justify-content: space-between; align-items: baseline; gap: .5rem; flex-wrap: wrap; }
+  .name { font-weight: 600; font-size: 1rem; }
+  .fw { font-size: .72rem; color: #8bd0a0; background: #122a1a; border: 1px solid #1f4a2e; border-radius: 999px; padding: .1rem .55rem; white-space: nowrap; }
+  .desc { color: #a6adc0; font-size: .87rem; margin-top: .3rem; }
+  footer { margin-top: 3rem; color: #8b93a7; font-size: .78rem; }
+  footer a { color: #8b93a7; }
+</style>
+</head>
+<body>
+<main>
+  <h1>PS5 — Herramientas de la escena</h1>
+  <p class="sub">Solo enlaces a los repositorios originales. Nada se descarga ni se aloja aquí.</p>
+
+  <h2>DNS para la consola</h2>
+  <div class="dns-box">
+    <strong>45.56.67.85</strong> — <code>45.56.67.85</code><br>
+    <span class="desc">DNS indicado en el README oficial de ElNino (BreadJS). Comprobado por mí contra esa fuente.</span>
+  </div>
+  <div class="dns-box">
+    <strong>151.80.59.238</strong> — <code>151.80.59.238</code><br>
+    <span class="desc">Para firmware 14.42, según se indicó aparte.</span>
+    <div class="warn">⚠️ Esta IP no está verificada contra ninguna fuente oficial. Apuntar el DNS de la consola
+      a un servidor redirige todo su tráfico, no solo el del jailbreak. Confirma esta dirección en el repo o
+      vídeo original antes de usarla.</div>
+  </div>
+  <p class="desc">Ajustes → Red → Configurar conexión a Internet → editar la conexión → DNS primario. Dejar el
+    secundario en blanco.</p>
+
+  <h2>ElNino (jailbreak de navegador)</h2>
+  <div class="cards">
+    <a class="card" href="https://github.com/BreadJS/elnino" target="_blank" rel="noopener">
+      <div class="card-top"><span class="name">ElNino</span><span class="fw">14.00–14.42</span></div>
+      <div class="desc">Cadena de jailbreak vía WebKit. Se abre desde el navegador de la consola. GPL-3.0.</div>
+    </a>
+    <a class="card" href="https://github.com/amrly02/elnino-autoloader/releases" target="_blank" rel="noopener">
+      <div class="card-top"><span class="name">ElNino Autoloader</span><span class="fw">14.00–14.42</span></div>
+      <div class="desc">Automatiza la carga de ElNino y abre Payload Manager.</div>
+    </a>
+    <a class="card" href="https://github.com/eymenhuda/elnino-autoloader/releases" target="_blank" rel="noopener">
+      <div class="card-top"><span class="name">ElNino Autoloader (fork usado en el vídeo)</span><span class="fw">14.00–14.42</span></div>
+      <div class="desc">Fork alternativo del autoloader; instala un icono en el menú de inicio.</div>
+    </a>
+  </div>
+
+  <h2>Payloads y utilidades</h2>
+  <div class="cards">
+    <a class="card" href="https://github.com/Fenix46/kstuff-ng-14.23/releases" target="_blank" rel="noopener">
+      <div class="card-top"><span class="name">kstuff-ng</span><span class="fw">14.00–14.42</span></div>
+      <div class="desc">Parches de kernel para instalar FPKG homebrew.</div>
+    </a>
+    <a class="card" href="https://github.com/Fenix46/ShadowMountPlus-14.23/releases" target="_blank" rel="noopener">
+      <div class="card-top"><span class="name">ShadowMountPlus</span><span class="fw">14.00–14.42</span></div>
+      <div class="desc">Montaje de ficheros sobre el sistema para cargar contenido modificado.</div>
+    </a>
+    <a class="card" href="https://github.com/ItsJokerZz/nexHEN/releases" target="_blank" rel="noopener">
+      <div class="card-top"><span class="name">nexHEN</span><span class="fw">14.00–14.42</span></div>
+      <div class="desc">Gestor de payloads, plugins y parches de juego, con autoactualización.</div>
+    </a>
+    <a class="card" href="https://github.com/drakmor/nanoDNS/releases" target="_blank" rel="noopener">
+      <div class="card-top"><span class="name">nanoDNS</span><span class="fw">PS5 1.00–14.42</span></div>
+      <div class="desc">Servidor DNS para la propia consola, por si prefieres alojarlo tú.</div>
+    </a>
+    <a class="card" href="https://github.com/drakmor/ftpsrv/releases" target="_blank" rel="noopener">
+      <div class="card-top"><span class="name">ftpsrv</span><span class="fw">14.00–14.23</span></div>
+      <div class="desc">Servidor FTP para subir y bajar ficheros de la consola por red.</div>
+    </a>
+  </div>
+
+  <h2>Aplicaciones PKG</h2>
+  <div class="cards">
+    <a class="card" href="https://github.com/TheWizWikii/PS5-Stuff/releases/download/tools/InternetBrowser-PS5M.pkg" target="_blank" rel="noopener">
+      <div class="card-top"><span class="name">Navegador de internet</span></div>
+      <div class="desc">PKG homebrew de navegador para PS5.</div>
+    </a>
+  </div>
+
+  <footer>
+    Página de enlaces, sin binarios propios. Revisa la licencia y el README de cada proyecto antes de usarlo;
+    las versiones y compatibilidades cambian, confírmalas en el repositorio original.
+  </footer>
+</main>
+</body>
+</html>
